@@ -49,7 +49,7 @@ public static class ChatbotTools
 {
     [Description("Gets the current date and time in the specified timezone.")]
     public static string GetCurrentDateTime(
-        [Description("IANA timezone name like 'UTC', 'Europe/London', 'Asia/Karachi', 'America/New_York'")] string timezone = "UTC")
+        [Description("IANA timezone name like 'UTC', 'Europe/London', 'Asia/Kolkata', 'America/New_York'")] string timezone = "UTC")
     {
         try
         {
@@ -65,7 +65,7 @@ public static class ChatbotTools
 
     [Description("Gets the current weather and 3-day forecast for a city.")]
     public static string GetWeatherForecast(
-        [Description("City name, e.g. 'London', 'Tokyo', 'Karachi'")] string city)
+        [Description("City name, e.g. 'London', 'Tokyo', 'Kolkata'")] string city)
     {
         // Simulated weather data (real app: call OpenWeatherMap API).
         var data = new Dictionary<string, (string Current, string[] Forecast)>(StringComparer.OrdinalIgnoreCase)
@@ -73,7 +73,7 @@ public static class ChatbotTools
             ["London"]   = ("14°C, overcast",    ["Day 1: 12°C rain", "Day 2: 15°C cloudy", "Day 3: 18°C sunny"]),
             ["Tokyo"]    = ("28°C, humid",        ["Day 1: 29°C humid", "Day 2: 27°C showers", "Day 3: 30°C sunny"]),
             ["New York"] = ("22°C, sunny",        ["Day 1: 23°C sunny", "Day 2: 20°C cloudy", "Day 3: 19°C rain"]),
-            ["Karachi"]  = ("36°C, hot",          ["Day 1: 37°C hot", "Day 2: 35°C haze", "Day 3: 38°C very hot"]),
+            ["Kolkata"]  = ("36°C, hot",          ["Day 1: 37°C hot", "Day 2: 35°C haze", "Day 3: 38°C very hot"]),
             ["Paris"]    = ("17°C, partly cloudy",["Day 1: 18°C cloudy", "Day 2: 20°C sunny", "Day 3: 16°C rain"]),
             ["Sydney"]   = ("21°C, mild",         ["Day 1: 22°C mild", "Day 2: 20°C windy", "Day 3: 19°C cloudy"])
         };

@@ -72,7 +72,7 @@ public static class Ex07_FunctionCalling
         var rates = new Dictionary<string, decimal>(StringComparer.OrdinalIgnoreCase)
         {
             ["USD"] = 1.00m, ["EUR"] = 0.92m, ["GBP"] = 0.79m,
-            ["JPY"] = 149.5m, ["CAD"] = 1.36m, ["AUD"] = 1.53m, ["PKR"] = 278.5m
+            ["JPY"] = 149.5m, ["CAD"] = 1.36m, ["AUD"] = 1.53m, ["IRN"] = 95.0m
         };
 
         if (!rates.TryGetValue(fromCurrency, out var fromRate) ||

@@ -48,7 +48,7 @@ public static class Ex10_LoggingMiddleware
             ["London"] = "12°C, partly cloudy",
             ["New York"] = "22°C, sunny",
             ["Tokyo"] = "28°C, humid",
-            ["Karachi"] = "35°C, hot and sunny",
+            ["Kolkata"] = "35°C, hot and sunny",
             ["Berlin"] = "15°C, overcast"
         };
         return data.TryGetValue(city, out var weather)
